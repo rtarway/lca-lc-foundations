@@ -59,6 +59,15 @@ Make a virtual environment and install dependencies. [More info](#python-virtual
 uv sync
 ```
 
+#### Using Custom `langchain-google` Fork
+
+If you need to use the patched version of `langchain-google-genai` from the fork:
+
+```bash
+# Install from the custom fork
+uv pip install "langchain-google-genai @ git+https://github.com/rtarway/langchain-google.git#subdirectory=libs/genai"
+```
+
 </details>
 
 <details>
